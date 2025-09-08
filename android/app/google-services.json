@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "727564043033",
+    "project_id": "ezpaypro",
+    "storage_bucket": "ezpaypro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727564043033:android:4cb59530d1d2d294b1bb88",
+        "android_client_info": {
+          "package_name": "com.example.customer2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzfuruaIKBxhdU643SqUGHGT3JwAX0ZfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727564043033:android:a40cdb3b53ef05c5b1bb88",
+        "android_client_info": {
+          "package_name": "com.example.merchant2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzfuruaIKBxhdU643SqUGHGT3JwAX0ZfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
